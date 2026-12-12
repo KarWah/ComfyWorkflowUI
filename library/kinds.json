@@ -1,0 +1,52 @@
+{
+  "portrait": {
+    "name": "Portrait", "people": "one", "features": "character",
+    "camera": ["cowboy shot, from side, looking at viewer", "upper body, looking at viewer", "cowboy shot, from below"]
+  },
+  "closeup": {
+    "name": "Close-up", "people": "one", "features": "character",
+    "camera": ["close-up, face focus", "portrait, from side", "upper body, face focus"]
+  },
+  "scene": {
+    "name": "Scene", "people": "any", "features": "character",
+    "camera": ["wide shot, from side", "wide shot, from above", "full body, from side"]
+  },
+  "action": {
+    "name": "Action", "people": "any", "features": "character", "movement": true,
+    "camera": ["full body, from side, dynamic angle", "full body, from below, foreshortening", "cowboy shot, dutch angle, foreshortening"],
+    "avoid": "(standing still, static pose:1.2)"
+  },
+  "item": {
+    "name": "Item", "people": "none", "features": "item",
+    "camera": ["still life, centered", "still life, from side", "still life, close-up"],
+    "tags": "(still life:1.3), (object focus:1.2)"
+  },
+  "loading": {
+    "name": "Loading art", "people": "none", "features": "place",
+    "camera": ["wide shot, establishing shot"],
+    "tags": "scenery, atmospheric perspective, dramatic depth, dark foreground",
+    "avoid": "(title, ui:1.3), (letterboxed, black bars:1.4)"
+  },
+  "backdrop": {
+    "name": "Backdrop", "people": "none", "features": "place",
+    "camera": ["very wide shot, eye level"],
+    "tags": "scenery, landscape, background art, muted colors, soft even lighting",
+    "avoid": "(portal, hole, pit, well, fountain, magic circle, altar, pedestal, orb, from above, close-up:1.35), (letterboxed, black bars:1.4)"
+  },
+  "menu": {
+    "name": "Key art", "people": "one", "features": "character",
+    "camera": ["wide shot, subject on the right side"],
+    "tags": "scenery, negative space on the left, dark left side, cinematic composition",
+    "avoid": "(title, ui:1.3), (letterboxed, black bars:1.4)"
+  },
+  "hero": {
+    "name": "Hero portrait", "people": "one", "features": "character",
+    "camera": ["cowboy shot, centered, looking at viewer"],
+    "tags": "character portrait, space above head",
+    "avoid": "(letterboxed, black bars:1.4)"
+  },
+  "free": {
+    "name": "Free", "people": "any", "features": "character",
+    "camera": ["wide shot", "from side", "from below"]
+  }
+}

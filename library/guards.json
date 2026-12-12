@@ -1,0 +1,7 @@
+{
+  "_about": "Sent to the sampler with every render and never shown in the page. Each key is added when it applies.",
+  "always": "worst quality, low quality, lowres, bad anatomy, bad hands, extra fingers, missing fingers, extra limbs, deformed, jpeg artifacts, watermark, signature, text, logo, (frame, border:1.2), (3d:1.2), (split screen, multiple views, comic, panels:1.3), (blood, gore:1.2), (monochrome, greyscale:1.2)",
+  "family_friendly": "(nsfw, nude, cleavage, revealing clothes, underwear:1.3), child, young, teenage, aged down",
+  "no_people": "(1girl, 1boy, person, humanoid, monster girl, people, silhouette, face, dress, arms, hands:1.45)",
+  "one_person": "(multiple girls, multiple boys, crowd:1.3)"
+}

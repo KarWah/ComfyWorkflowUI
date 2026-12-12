@@ -1,0 +1,38 @@
+{
+  "card": {
+    "name": "Card", "group": "Cards", "render": [832, 1216], "export": [960, 1440],
+    "kinds": ["portrait", "closeup", "scene", "action", "item"],
+    "frame": {"image": "assets/frames/card.png", "window": {"cx": 482.5, "cy": 464, "rx": 303.5, "ry": 437, "bleed": 5}}
+  },
+  "hero": {
+    "name": "Hero", "group": "Game screens", "render": [1152, 832], "export": [1210, 862], "kinds": ["hero"],
+    "preview_frame": "assets/frames/hero.png"
+  },
+  "loading": {
+    "name": "Loading screen", "group": "Game screens", "render": [1344, 768], "export": [1920, 1080], "kinds": ["loading", "scene"],
+    "guides": [{"text": "Gameplay tip goes here", "x": 960, "y": 960}, {"x": 560, "y": 1000, "w": 800, "h": 18}]
+  },
+  "background": {
+    "name": "Background", "group": "Game screens", "render": [1344, 768], "export": [1920, 1080], "kinds": ["backdrop", "scene"],
+    "guides": [
+      {"x": 440, "y": 270, "w": 1040, "h": 265, "text": "Opponent's row"},
+      {"x": 440, "y": 570, "w": 1040, "h": 265, "text": "Player's row"}
+    ]
+  },
+  "menu": {
+    "name": "Main menu", "group": "Game screens", "render": [1344, 768], "export": [1920, 1080], "kinds": ["menu", "scene"],
+    "guides": [{"x": 160, "y": 300, "w": 340, "h": 560, "text": "Menu"}]
+  },
+  "square": {
+    "name": "Square picture", "group": "Pictures", "render": [1024, 1024], "export": [1024, 1024],
+    "kinds": ["free", "portrait", "scene", "action", "item"]
+  },
+  "wide": {
+    "name": "Wide picture", "group": "Pictures", "render": [1344, 768], "export": [1920, 1080],
+    "kinds": ["free", "scene", "action", "loading"]
+  },
+  "tall": {
+    "name": "Tall picture", "group": "Pictures", "render": [832, 1216], "export": [832, 1216],
+    "kinds": ["free", "portrait", "scene", "action", "item"]
+  }
+}

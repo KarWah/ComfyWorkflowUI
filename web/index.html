@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Comfy Workflow UI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Comfy Workflow UI</h1>
+  <div class="seg" id="groupSeg"></div>
+  <div class="spacer"></div>
+  <div class="queue">
+    <span id="comfyDot" class="dot"></span>
+    <span id="queueText">Connecting</span>
+    <div class="bar"><div id="queueBar"></div></div>
+    <button id="cancelBtn" class="ghost small" hidden>Cancel</button>
+  </div>
+</header>
+
+<main>
+  <aside id="listPane">
+    <div class="listTop">
+      <input id="search" type="search" placeholder="Search" aria-label="Search">
+      <button id="newBtn" class="small">+ New</button>
+    </div>
+    <div class="filters">
+      <select id="themeFilter" aria-label="Theme"></select>
+      <select id="formatFilter" aria-label="Format"></select>
+      <select id="artFilter" aria-label="Progress">
+        <option value="">Any status</option>
+        <option value="missing">Not exported</option>
+        <option value="has">Exported</option>
+      </select>
+    </div>
+    <ul id="entryList"></ul>
+    <div class="batch">
+      <span id="shownCount"></span>
+      <label>×<input id="batchCount" type="number" min="1" max="8" value="1"></label>
+      <button id="batchBtn" class="small ghost" title="Queue every entry in this list with its saved recipe">Queue all shown</button>
+    </div>
+  </aside>
+
+  <section id="editor">
+    <div id="empty" class="empty">Pick an entry on the left, or make a new one.</div>
+    <div id="editorBody" hidden>
+      <div class="entryHead">
+        <div>
+          <h2 id="entryName"></h2>
+          <div id="entryMeta" class="meta"></div>
+          <div id="entryRules" class="rules"></div>
+        </div>
+        <div class="kindBox">
+          <label>Kind of picture</label>
+          <div class="seg" id="kindSeg"></div>
+          <button id="removeBtn" class="ghost small danger" hidden>Remove entry</button>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="blockHead">
+          <label for="brief"><b class="step">1</b> The brief <span class="hint">what the picture shows, most important first</span></label>
+          <button id="resetBrief" class="ghost small">Original brief</button>
+        </div>
+        <textarea id="brief" rows="4" placeholder="e.g. 1girl, solo, knight, silver armor, raising a shield, castle gate, sunset"></textarea>
+        <div id="checks" class="checks"></div>
+      </div>
+
+      <div class="block">
+        <div class="blockHead">
+          <label><b class="step">2</b> Details <span class="hint" id="fillHint"></span></label>
+          <span class="seg" id="fillSeg">
+            <button data-fill="off">Brief only</button>
+            <button data-fill="scene">Fill the scene</button>
+            <button data-fill="full">Fill everything</button>
+          </span>
+        </div>
+        <div id="summary" class="summary"></div>
+        <details>
+          <summary>Choose each feature yourself</summary>
+          <div id="slots" class="slots"></div>
+          <button id="resetSlots" class="ghost small">Reset to defaults</button>
+        </details>
+      </div>
+
+      <div class="block">
+        <div class="blockHead"><label for="model"><b class="step">3</b> Model and LoRAs <span class="hint">up to 3 LoRAs</span></label></div>
+        <select id="model"></select>
+        <div id="loras" class="loras"></div>
+      </div>
+
+      <details class="block">
+        <summary>Seed, sampler and extra tags</summary>
+        <div class="adv">
+          <label>Seed <input id="seed" type="text" inputmode="numeric" placeholder="random"></label>
+          <label>First pass steps <input id="steps" type="number" min="5" max="80"></label>
+          <label>Detail pass steps <input id="refine_steps" type="number" min="5" max="80"></label>
+          <label>CFG <input id="cfg" type="number" step="0.1" min="1" max="12"></label>
+          <label>Detail strength <input id="denoise" type="number" step="0.05" min="0.1" max="0.9"></label>
+          <label class="check"><input id="lockSeed" type="checkbox"> Lock the seed</label>
+        </div>
+        <div class="row2">
+          <label>Extra tags <input id="extra" type="text" placeholder="added at the end"></label>
+          <label>Leave out <input id="avoid" type="text" placeholder="e.g. hat, fog"></label>
+        </div>
+      </details>
+
+      <div class="actions">
+        <button id="saveBtn" class="ghost">Save recipe</button>
+        <div class="spacer"></div>
+        <label class="count">×<input id="count" type="number" min="1" max="32" value="4"></label>
+        <button id="genBtn">Generate</button>
+      </div>
+
+      <details class="prompt">
+        <summary>Prompt <span id="pvSeed" class="hint"></span></summary>
+        <p id="pvPrompt" class="mono"></p>
+      </details>
+    </div>
+  </section>
+
+  <aside id="rendersPane">
+    <div class="paneHead"><h3>Exported</h3></div>
+    <div id="exported" class="exported"></div>
+    <div class="paneHead">
+      <h3>Renders <span id="renderCount" class="hint"></span></h3>
+      <select id="renderSort" aria-label="Order"><option value="new">Newest</option><option value="best">Best rated</option></select>
+    </div>
+    <div id="renders" class="renders"></div>
+  </aside>
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modalBox">
+    <canvas id="canvas"></canvas>
+    <div class="modalSide">
+      <div id="mStars" class="stars big" title="Rate: keys 1-5, 0 clears"></div>
+      <h3 id="fitTitle"></h3>
+      <label>Zoom <input id="fZoom" type="range" min="1" max="2.5" step="0.01"></label>
+      <label>Left / right <input id="fX" type="range" min="-1" max="1" step="0.01"></label>
+      <label>Up / down <input id="fY" type="range" min="-1" max="1" step="0.01"></label>
+      <label id="dimBox">Darken <input id="fDim" type="range" min="0" max="0.8" step="0.02"></label>
+      <label class="check" id="guideBox"><input id="fGuide" type="checkbox" checked> Show the game's UI (not exported)</label>
+      <p class="hint">Drag the picture to move it, scroll to zoom.</p>
+      <button id="exportBtn">Export</button>
+      <div class="modalRow">
+        <button id="seedBtn" class="ghost small">Reuse this recipe and seed</button>
+        <button id="rawBtn" class="ghost small">Open full render</button>
+        <button id="delBtn" class="ghost small danger">Delete render</button>
+      </div>
+      <details><summary>Prompt</summary><p id="mPrompt" class="mono"></p></details>
+      <button id="closeModal" class="ghost small close">Close</button>
+    </div>
+  </div>
+</div>
+
+<div id="newModal" class="modal" hidden>
+  <form id="newForm" class="modalBox newBox">
+    <h3>New entry</h3>
+    <label>Name <input name="name" required maxlength="80"></label>
+    <div class="row2">
+      <label>Format <select name="format" id="newFormat"></select></label>
+      <label>Kind <select name="kind" id="newKind"></select></label>
+    </div>
+    <label>Theme <select name="theme" id="newTheme"></select></label>
+    <label>Brief <textarea name="brief" rows="4" required placeholder="what the picture shows, most important first"></textarea></label>
+    <details id="newCard">
+      <summary>Card details (optional)</summary>
+      <div class="adv">
+        <label>Type <input name="d_type"></label>
+        <label>Rarity <input name="d_rarity"></label>
+        <label>Cost <input name="d_cost" type="number" min="0"></label>
+        <label>Attack <input name="d_attack" type="number" min="0"></label>
+        <label>Health <input name="d_health" type="number" min="0"></label>
+        <label>Tags <input name="d_tags"></label>
+      </div>
+      <label>Rules text <input name="d_rules"></label>
+    </details>
+    <div class="actions"><div class="spacer"></div>
+      <button type="button" id="newCancel" class="ghost">Cancel</button><button>Create</button></div>
+  </form>
+</div>
+
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

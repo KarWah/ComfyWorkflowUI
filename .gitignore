@@ -1,0 +1,13 @@
+# Your pictures, entries and settings stay on your machine
+output/*
+data/*
+!output/.gitkeep
+!data/.gitkeep
+config.local.json
+
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store

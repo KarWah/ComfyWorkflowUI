@@ -1,0 +1,13 @@
+{
+  "host": "127.0.0.1",
+  "port": 5070,
+  "comfy_url": "http://127.0.0.1:8188",
+  "workflow": "workflows/default.json",
+  "output_dir": "output",
+  "data_dir": "data",
+  "models": [
+    {"file": "waiIllustriousSDXL_v170.safetensors", "name": "WAI Illustrious v17", "note": "strong at movement"},
+    {"file": "oneObsession_v24.safetensors", "name": "oneObsession v24", "note": "soft, detailed scenery"},
+    {"file": "prefectIllustriousXL_v8.safetensors", "name": "Prefect Illustrious v8", "note": "clean line art"}
+  ]
+}

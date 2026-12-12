@@ -1,0 +1,2 @@
+Pillow>=9.5
+websocket-client>=1.6   # optional: live render progress

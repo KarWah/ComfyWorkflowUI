@@ -1,0 +1,194 @@
+{
+  "wayfarers": {
+    "name": "Wayfarers",
+    "color": "#8a7fa3",
+    "setting": [
+      "fantasy tavern, wooden beams, rustic bar, warm hearth, hanging lanterns",
+      "castle hall, stone pillars, hanging banners, tall windows, distant mountains",
+      "fantasy landscape, ruins, wildflowers in foreground, distant castle, sunset sky",
+      "library, tall bookshelves, scattered books, candles, arched window"
+    ],
+    "lighting": [
+      "golden hour, warm sunset glow, long shadows, warm rim light",
+      "warm hearth glow, candlelight, long shadows, warm rim light",
+      "sunbeam, light rays, dust motes, warm rim light"
+    ],
+    "effect": [
+      "magic circle, glowing runes, light particles",
+      "swirling energy, aura, sparkles",
+      "arcane glow, floating runes",
+      "shockwave, light particles"
+    ],
+    "palette": [
+      "warm tones, earth tones",
+      "soft colors, warm tones"
+    ]
+  },
+  "thornwood": {
+    "name": "Thornwood",
+    "color": "#5fae5f",
+    "setting": [
+      "enchanted forest, giant tree roots, ferns in foreground, glowing flowers, distant light through trees",
+      "forest clearing, moss, wildflowers, fallen log, light shafts between trees",
+      "elven treehouse, wooden balcony, hanging lanterns, vines, forest canopy in background",
+      "overgrown ruins, thorned vines, stone arch, amber sap, misty forest background",
+      "moonwell, glowing pool, stone ring, pink blossoms, night forest"
+    ],
+    "lighting": [
+      "golden hour, dappled sunlight, long shadows, warm rim light",
+      "sunset through trees, light rays, warm rim light, fireflies",
+      "moonlight, warm lantern light, rim light, glowing flowers, soft shadows"
+    ],
+    "effect": [
+      "swirling petals, pollen, sparkles",
+      "vines of light, floating leaves",
+      "glowing spores, fireflies",
+      "thorned vines, green aura"
+    ],
+    "palette": [
+      "green and gold, amber accents, pink flowers",
+      "emerald green, warm amber, glowing flowers"
+    ]
+  },
+  "alchemists": {
+    "name": "Alchemists' Guild",
+    "color": "#e06fd2",
+    "setting": [
+      "alchemy laboratory, glass flasks in foreground, brass pipes, bubbling cauldron, shelves of bottles",
+      "potion shop, wooden counter, shelves of bottles, hanging herbs, shop window"
+    ],
+    "lighting": [
+      "warm candlelight, pink glow, rim light, soft shadows",
+      "golden hour, sunlight through window, warm rim light, long shadows, steam"
+    ],
+    "effect": [
+      "pink smoke, sparkles, sparkles",
+      "pink bubbles, steam, glitter",
+      "glowing pink liquid splash, droplets",
+      "curling smoke, magenta glow"
+    ],
+    "palette": [
+      "pink and purple, brass accents",
+      "magenta glow, brass, glass"
+    ]
+  },
+  "velvet-court": {
+    "name": "Velvet Court",
+    "color": "#d03a55",
+    "setting": [
+      "demonic throne room, crimson velvet curtains, gold trim, candelabra, tall gothic windows",
+      "masquerade ballroom, chandeliers, marble floor, dancing silhouettes, balcony",
+      "gothic palace hall, chandelier, crimson banners, tall windows"
+    ],
+    "lighting": [
+      "candlelight, warm glow, crimson rim light, long shadows",
+      "firelight, hellfire glow, warm rim light, soft shadows"
+    ],
+    "effect": [
+      "crimson aura, glowing soul wisps",
+      "dark aura, purple flames",
+      "rose petals, crimson mist",
+      "sparkles, black and red smoke"
+    ],
+    "palette": [
+      "crimson and gold, black velvet",
+      "red and black, gold trim"
+    ]
+  },
+  "iron-order": {
+    "name": "Iron Order",
+    "color": "#a3a3b8",
+    "setting": [
+      "dungeon, stone walls, hanging chains, iron brazier, arched doorway",
+      "manor study, leather armchair, bookshelves, fireplace, heavy curtains",
+      "throne room, dark stone, red banners, candles, raised dais",
+      "training hall, red banners, weapon racks, torches, stone arches"
+    ],
+    "lighting": [
+      "torchlight, warm glow, long shadows, warm rim light",
+      "firelight, candlelight, red rim light, soft shadows"
+    ],
+    "effect": [
+      "chains of light, glowing sigils",
+      "glowing runes, silver chains",
+      "red candle flames, sparks",
+      "binding circle, glowing lines"
+    ],
+    "palette": [
+      "black leather, silver accents, red accents",
+      "dark wood, leather, silver chain accents"
+    ]
+  },
+  "sunken-grotto": {
+    "name": "Sunken Grotto",
+    "color": "#34c3c3",
+    "setting": [
+      "underwater cave, bioluminescent plants, coral in foreground, light rays from surface, bubbles",
+      "grotto, glowing pools, crystals, dripping water, cave opening in background",
+      "sunken temple, broken pillars, coral, seaweed, teal light",
+      "sea cave, tide pools, wet rocks, starfish, distant moonlit sea"
+    ],
+    "lighting": [
+      "bioluminescent glow, warm lantern light, teal rim light, caustics",
+      "light rays through water, caustics, rim light, soft shadows"
+    ],
+    "effect": [
+      "water magic, bubbles, splashing",
+      "bioluminescent particles, glowing droplets",
+      "slime splash, glowing droplets",
+      "glowing tentacle trails, mist"
+    ],
+    "palette": [
+      "teal and magenta, bioluminescence",
+      "aqua, magenta accents, glowing water"
+    ]
+  },
+  "fallen-sanctum": {
+    "name": "Fallen Sanctum",
+    "color": "#e5c872",
+    "setting": [
+      "cathedral, stained glass windows, stone pillars, candles, long aisle",
+      "chapel, altar, candles in foreground, incense smoke, arched windows",
+      "ruined church, broken stained glass, overgrown pews, light shafts, rubble",
+      "temple, marble pillars, gold ornaments, reflecting pool, open sky"
+    ],
+    "lighting": [
+      "stained glass light, light rays, warm rim light, long shadows",
+      "golden hour, sunlight through window, god rays, warm rim light"
+    ],
+    "effect": [
+      "holy light, light rays, feathers",
+      "violet corruption, dark feathers, cracked halo light",
+      "glowing stained glass shards",
+      "candle flames, incense smoke"
+    ],
+    "palette": [
+      "white and gold, purple accents",
+      "ivory, gold trim, violet accents"
+    ]
+  },
+  "hollow-crypt": {
+    "name": "Hollow Crypt",
+    "color": "#7fbf8a",
+    "setting": [
+      "crypt, stone coffins, candles in foreground, bone ornaments, arched stone ceiling",
+      "graveyard, tombstones, iron fence, fog, full moon, dead tree",
+      "gothic mansion, candelabra, crimson curtains, portrait paintings, grand staircase",
+      "mausoleum, carved angels, green soulfire braziers, cobwebs, iron gate"
+    ],
+    "lighting": [
+      "candlelight, warm glow, green rim light, long shadows",
+      "moonlight, warm lantern light, green soulfire glow, rim light, soft shadows"
+    ],
+    "effect": [
+      "green soulfire, soul wisps",
+      "ghostly mist, floating bones, green glow",
+      "glowing green runes, necromancy",
+      "black smoke, spectral hands"
+    ],
+    "palette": [
+      "bone white, green glow accents, black cloth",
+      "black and green, candlelight, bone white"
+    ]
+  }
+}
